@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-12-03T21:27:50.654257+00:00",
+  "client": "official MCP Python SDK ClientSession",
+  "upstream": "https://api.mangaupdates.com/v1/",
+  "attribution": "Data provided by MangaUpdates. https://www.mangaupdates.com/",
+  "stdio": [
+    {
+      "tool": "search_series",
+      "success": true,
+      "returned_count": 25
+    },
+    {
+      "tool": "discover_series",
+      "success": true,
+      "returned_count": 4
+    },
+    {
+      "tool": "get_series",
+      "success": true,
+      "returned_count": null
+    },
+    {
+      "tool": "list_genres",
+      "success": true,
+      "returned_count": null
+    },
+    {
+      "tool": "search_categories",
+      "success": true,
+      "returned_count": 24
+    },
+    {
+      "tool": "search_creators",
+      "success": true,
+      "returned_count": 25
+    },
+    {
+      "tool": "get_creator",
+      "success": true,
+      "returned_count": null
+    },
+    {
+      "tool": "get_reviews",
+      "success": true,
+      "returned_count": 3
+    },
+    {
+      "tool": "get_review",
+      "success": true,
+      "returned_count": null
+    },
+    {
+      "tool": "get_series_releases",
+      "success": true,
+      "returned_count": 25
+    },
+    {
+      "tool": "search_releases",
+      "success": true,
+      "returned_count": 25
+    }
+  ],
+  "streamable_http": [
+    {
+      "tool": "search_series",
+      "success": true,
+      "returned_count": 25
+    }
+  ],
+  "limitations": "Live smoke exercises every tool over stdio and one live search over HTTP. Offline protocol tests exercise every tool over both transports. No GUI clients or Inspector were manually tested."
+}

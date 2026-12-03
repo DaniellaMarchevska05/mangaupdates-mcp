@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "description": "Editorial sample, not a random population sample. Lesser-known is a qualitative label, not a measured popularity claim. Expected titles were specified before retrieval. MangaUpdates taxonomy determines publication type.",
+  "cases": [
+    {"key": "naruto", "query": "Naruto", "expected_titles": ["Naruto"], "type": "Manga", "stratum": "popular", "bl": false},
+    {"key": "one-piece", "query": "One Piece", "expected_titles": ["One Piece"], "type": "Manga", "stratum": "popular", "bl": false},
+    {"key": "solo-leveling", "query": "Solo Leveling", "expected_titles": ["Solo Leveling", "Na Honjaman Level Up"], "type": "Manhwa", "stratum": "popular", "bl": false},
+    {"key": "here-u-are", "query": "Here U Are", "expected_titles": ["Here U Are"], "type": "Manhua", "stratum": "popular", "bl": true},
+    {"key": "yokohama", "query": "Yokohama Kaidashi Kikou", "expected_titles": ["Yokohama Kaidashi Kikou"], "type": "Manga", "stratum": "lesser-known", "bl": false},
+    {"key": "haru", "query": "Haru no Noroi", "expected_titles": ["Haru no Noroi"], "type": "Manga", "stratum": "lesser-known", "bl": false},
+    {"key": "madk", "query": "MADK", "expected_titles": ["MADK"], "type": "Manga", "stratum": "lesser-known", "bl": true},
+    {"key": "umibe", "query": "Umibe no Etranger", "expected_titles": ["Umibe no Etranger", "Umibe no Étranger"], "type": "Manga", "stratum": "lesser-known", "bl": true},
+    {"key": "shimanami", "query": "Shimanami Tasogare", "expected_titles": ["Shimanami Tasogare"], "type": "Manga", "stratum": "lesser-known", "bl": true},
+    {"key": "semantic", "query": "Semantic Error", "expected_titles": ["Semantic Error"], "type": "Manhwa", "stratum": "popular", "bl": true},
+    {"key": "heesu", "query": "Heesu in Class 2", "expected_titles": ["Heesu in Class 2", "2 Ban Ihui-su"], "type": "Manhwa", "stratum": "lesser-known", "bl": true},
+    {"key": "shoulder", "query": "A Shoulder to Cry On", "expected_titles": ["A Shoulder to Cry On", "Sonyeoneul Wilohae Jwo"], "type": "Manhwa", "stratum": "lesser-known", "bl": true},
+    {"key": "19-days", "query": "19 Tian", "expected_titles": ["19 Tian", "19 Days"], "type": "Manhua", "stratum": "popular", "bl": true},
+    {"key": "salt", "query": "Salt Friend", "expected_titles": ["Salt Friend", "Yan You"], "type": "Manhua", "stratum": "lesser-known", "bl": true},
+    {"key": "ravages", "query": "The Ravages of Time", "expected_titles": ["The Ravages of Time", "Huo Feng Liao Yuan"], "type": "Manhua", "stratum": "lesser-known", "bl": false},
+    {"key": "long-march", "query": "Song of the Long March", "expected_titles": ["Song of the Long March", "Chang Ge Xing"], "type": "Manhua", "stratum": "lesser-known", "bl": false},
+    {"key": "naruto-ja", "query": "ナルト", "expected_titles": ["Naruto"], "expected_id": 17360452316, "type": "Manga", "stratum": "multilingual", "bl": false},
+    {"key": "naruto-zh", "query": "火影忍者", "expected_titles": ["Naruto"], "expected_id": 17360452316, "type": "Manga", "stratum": "multilingual", "bl": false},
+    {"key": "naruto-ru", "query": "Наруто", "expected_titles": ["Naruto"], "expected_id": 17360452316, "type": "Manga", "stratum": "multilingual", "bl": false}
+  ]
+}

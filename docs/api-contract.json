@@ -1,0 +1,334 @@
+{
+  "source": "https://mangaupdates.apidocumentation.com/",
+  "verified": "2026-12-03",
+  "requests": {
+    "/series/search": {
+      "properties": {
+        "search": {
+          "title": "search",
+          "type": "string"
+        },
+        "added_by": {
+          "title": "added_by",
+          "type": "integer"
+        },
+        "stype": {
+          "title": "stype",
+          "type": "string",
+          "enum": [
+            "title",
+            "description"
+          ]
+        },
+        "licensed": {
+          "title": "licensed",
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "type": {
+          "title": "type",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1Type",
+            "type": "string"
+          }
+        },
+        "year": {
+          "title": "year",
+          "type": "string"
+        },
+        "filter_types": {
+          "title": "filter_types",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1FilterTypes",
+            "type": "string"
+          }
+        },
+        "category": {
+          "title": "category",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1Category",
+            "type": "string"
+          }
+        },
+        "filter": {
+          "title": "filter",
+          "type": "string",
+          "enum": [
+            "scanlated",
+            "completed",
+            "oneshots",
+            "no_oneshots",
+            "some_releases",
+            "no_releases"
+          ]
+        },
+        "filters": {
+          "title": "filters",
+          "description": "Meant to replace 'filter', it lets you specify multiple filters as an array of strings",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1Filters",
+            "type": "string",
+            "enum": [
+              "scanlated",
+              "completed",
+              "oneshots",
+              "no_oneshots",
+              "some_releases",
+              "no_releases"
+            ]
+          }
+        },
+        "list": {
+          "title": "list",
+          "type": "string"
+        },
+        "page": {
+          "title": "page",
+          "type": "integer"
+        },
+        "perpage": {
+          "title": "perpage",
+          "type": "integer"
+        },
+        "letter": {
+          "title": "letter",
+          "type": "string"
+        },
+        "genre": {
+          "title": "genre",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1Genre",
+            "type": "string"
+          }
+        },
+        "exclude_genre": {
+          "title": "exclude_genre",
+          "type": "array",
+          "items": {
+            "title": "SeriesSearchRequestV1ExcludeGenre",
+            "type": "string"
+          }
+        },
+        "orderby": {
+          "title": "orderby",
+          "type": "string",
+          "enum": [
+            "score",
+            "title",
+            "rank",
+            "rating",
+            "year",
+            "date_added",
+            "week_pos",
+            "month1_pos",
+            "month3_pos",
+            "month6_pos",
+            "year_pos",
+            "list_reading",
+            "list_wish",
+            "list_complete",
+            "list_unfinished"
+          ]
+        },
+        "pending": {
+          "title": "pending",
+          "type": "boolean"
+        },
+        "include_rank_metadata": {
+          "title": "include_rank_metadata",
+          "type": "boolean"
+        },
+        "exclude_filtered_genres": {
+          "title": "exclude_filtered_genres",
+          "type": "boolean"
+        }
+      }
+    },
+    "/categories/search": {
+      "properties": {
+        "search": {
+          "title": "search",
+          "type": "string"
+        },
+        "page": {
+          "title": "page",
+          "type": "integer"
+        },
+        "perpage": {
+          "title": "perpage",
+          "type": "integer"
+        },
+        "letter": {
+          "title": "letter",
+          "type": "string"
+        },
+        "orderby": {
+          "title": "orderby",
+          "type": "string",
+          "enum": [
+            "category",
+            "agree",
+            "disagree",
+            "usage"
+          ]
+        }
+      }
+    },
+    "/authors/search": {
+      "properties": {
+        "search": {
+          "title": "search",
+          "type": "string"
+        },
+        "added_by": {
+          "title": "added_by",
+          "type": "integer"
+        },
+        "page": {
+          "title": "page",
+          "type": "integer"
+        },
+        "perpage": {
+          "title": "perpage",
+          "type": "integer"
+        },
+        "letter": {
+          "title": "letter",
+          "type": "string"
+        },
+        "genre": {
+          "title": "genre",
+          "type": "array",
+          "items": {
+            "title": "AuthorsSearchRequestV1Genre",
+            "type": "string"
+          }
+        },
+        "orderby": {
+          "title": "orderby",
+          "type": "string",
+          "enum": [
+            "name",
+            "series",
+            "score"
+          ]
+        },
+        "pending": {
+          "title": "pending",
+          "type": "boolean"
+        }
+      }
+    },
+    "/reviews/search": {
+      "properties": {
+        "search": {
+          "title": "search",
+          "type": "string"
+        },
+        "added_by": {
+          "title": "added_by",
+          "type": "integer"
+        },
+        "series_id": {
+          "title": "series_id",
+          "type": "integer"
+        },
+        "page": {
+          "title": "page",
+          "type": "integer"
+        },
+        "perpage": {
+          "title": "perpage",
+          "type": "integer"
+        },
+        "letter": {
+          "title": "letter",
+          "type": "string"
+        },
+        "pending": {
+          "title": "pending",
+          "type": "boolean"
+        }
+      }
+    },
+    "/releases/search": {
+      "properties": {
+        "search": {
+          "title": "search",
+          "type": "string"
+        },
+        "search_type": {
+          "title": "search_type",
+          "type": "string",
+          "enum": [
+            "series",
+            "regular"
+          ]
+        },
+        "added_by": {
+          "title": "added_by",
+          "type": "integer"
+        },
+        "page": {
+          "title": "page",
+          "type": "integer"
+        },
+        "perpage": {
+          "title": "perpage",
+          "type": "integer"
+        },
+        "letter": {
+          "title": "letter",
+          "type": "string"
+        },
+        "orderby": {
+          "title": "orderby",
+          "type": "string",
+          "enum": [
+            "date",
+            "time",
+            "title",
+            "vol",
+            "chap"
+          ]
+        },
+        "start_date": {
+          "title": "start_date",
+          "type": "string"
+        },
+        "end_date": {
+          "title": "end_date",
+          "type": "string"
+        },
+        "asc": {
+          "title": "asc",
+          "type": "string",
+          "enum": [
+            "asc",
+            "desc"
+          ]
+        },
+        "group_id": {
+          "title": "group_id",
+          "type": "integer"
+        },
+        "pending": {
+          "title": "pending",
+          "type": "boolean"
+        },
+        "include_metadata": {
+          "title": "include_metadata",
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

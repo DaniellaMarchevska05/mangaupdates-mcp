@@ -1,0 +1,9 @@
+[mcp_servers.mangaupdates]
+command = "uv"
+args = ["--directory", "/absolute/path/to/mangaupdates-mcp", "run", "--frozen", "mangaupdates-mcp"]
+# A cold status_contains query may fetch up to 25 detail records.
+tool_timeout_sec = 120
+
+[mcp_servers.mangaupdates.env]
+MU_REQUEST_INTERVAL = "1"
+MU_CACHE_TTL = "300"
