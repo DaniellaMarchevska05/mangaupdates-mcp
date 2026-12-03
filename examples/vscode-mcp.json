@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mangaupdates": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["--directory", "/absolute/path/to/mangaupdates-mcp", "run", "--frozen", "mangaupdates-mcp"]
+    }
+  }
+}

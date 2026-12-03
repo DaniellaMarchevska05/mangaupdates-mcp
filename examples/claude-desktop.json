@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mangaupdates": {
+      "command": "uv",
+      "args": ["--directory", "/absolute/path/to/mangaupdates-mcp", "run", "--frozen", "mangaupdates-mcp"],
+      "env": {"MU_REQUEST_INTERVAL": "1", "MU_CACHE_TTL": "300"}
+    }
+  }
+}

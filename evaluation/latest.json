@@ -1,0 +1,300 @@
+{
+  "evaluated_at": "2026-12-03T21:23:32.555505+00:00",
+  "source": "https://api.mangaupdates.com/v1/",
+  "attribution": "Data provided by MangaUpdates. https://www.mangaupdates.com/",
+  "limitations": "Small editorial sample; coverage means finding expected title/type among first 25 hits, not full-catalog recall. Errors count as misses. Aliases use independently verified Naruto ID. Filter results measure precision only, not recall; empty results are unscored. No semantic search evaluation.",
+  "overall": {
+    "queries": 19,
+    "errors": 0,
+    "top1_accuracy": 0.9473684210526315,
+    "recall_at_10": 1.0,
+    "sample_coverage_at_25": 1.0,
+    "mean_reciprocal_rank": 0.9532163742690059
+  },
+  "by_stratum": {
+    "lesser-known": {
+      "queries": 10,
+      "errors": 0,
+      "top1_accuracy": 1.0,
+      "recall_at_10": 1.0,
+      "sample_coverage_at_25": 1.0,
+      "mean_reciprocal_rank": 1.0
+    },
+    "multilingual": {
+      "queries": 3,
+      "errors": 0,
+      "top1_accuracy": 1.0,
+      "recall_at_10": 1.0,
+      "sample_coverage_at_25": 1.0,
+      "mean_reciprocal_rank": 1.0
+    },
+    "popular": {
+      "queries": 6,
+      "errors": 0,
+      "top1_accuracy": 0.8333333333333334,
+      "recall_at_10": 1.0,
+      "sample_coverage_at_25": 1.0,
+      "mean_reciprocal_rank": 0.8518518518518517
+    }
+  },
+  "bl": {
+    "queries": 9,
+    "errors": 0,
+    "top1_accuracy": 0.8888888888888888,
+    "recall_at_10": 1.0,
+    "sample_coverage_at_25": 1.0,
+    "mean_reciprocal_rank": 0.9012345679012346
+  },
+  "cases": [
+    {
+      "key": "naruto",
+      "query": "Naruto",
+      "type": "Manga",
+      "stratum": "popular",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 17360452316,
+      "top_title": "Naruto"
+    },
+    {
+      "key": "one-piece",
+      "query": "One Piece",
+      "type": "Manga",
+      "stratum": "popular",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 55099564912,
+      "top_title": "One Piece"
+    },
+    {
+      "key": "solo-leveling",
+      "query": "Solo Leveling",
+      "type": "Manhwa",
+      "stratum": "popular",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 15180124327,
+      "top_title": "Solo Leveling"
+    },
+    {
+      "key": "here-u-are",
+      "query": "Here U Are",
+      "type": "Manhua",
+      "stratum": "popular",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 17742616178,
+      "top_title": "Here U Are"
+    },
+    {
+      "key": "yokohama",
+      "query": "Yokohama Kaidashi Kikou",
+      "type": "Manga",
+      "stratum": "lesser-known",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 65634027388,
+      "top_title": "Yokohama Kaidashi Kikou"
+    },
+    {
+      "key": "haru",
+      "query": "Haru no Noroi",
+      "type": "Manga",
+      "stratum": "lesser-known",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 9115875580,
+      "top_title": "Haru no Noroi"
+    },
+    {
+      "key": "madk",
+      "query": "MADK",
+      "type": "Manga",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 9664903166,
+      "top_title": "MADK"
+    },
+    {
+      "key": "umibe",
+      "query": "Umibe no Etranger",
+      "type": "Manga",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 55423443357,
+      "top_title": "Umibe no Étranger"
+    },
+    {
+      "key": "shimanami",
+      "query": "Shimanami Tasogare",
+      "type": "Manga",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 67770256255,
+      "top_title": "Shimanami Tasogare"
+    },
+    {
+      "key": "semantic",
+      "query": "Semantic Error",
+      "type": "Manhwa",
+      "stratum": "popular",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 6346252448,
+      "top_title": "Semantic Error"
+    },
+    {
+      "key": "heesu",
+      "query": "Heesu in Class 2",
+      "type": "Manhwa",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 64008167956,
+      "top_title": "Heesu in Class 2"
+    },
+    {
+      "key": "shoulder",
+      "query": "A Shoulder to Cry On",
+      "type": "Manhwa",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 78112286282,
+      "top_title": "A Shoulder to Cry on"
+    },
+    {
+      "key": "19-days",
+      "query": "19 Tian",
+      "type": "Manhua",
+      "stratum": "popular",
+      "bl": true,
+      "rank": 9,
+      "candidates": 25,
+      "matched_id": 50189847461,
+      "top_title": "19 Days Anthology"
+    },
+    {
+      "key": "salt",
+      "query": "Salt Friend",
+      "type": "Manhua",
+      "stratum": "lesser-known",
+      "bl": true,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 8137642073,
+      "top_title": "Salt Friend"
+    },
+    {
+      "key": "ravages",
+      "query": "The Ravages of Time",
+      "type": "Manhua",
+      "stratum": "lesser-known",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 49242576612,
+      "top_title": "The Ravages of Time"
+    },
+    {
+      "key": "long-march",
+      "query": "Song of the Long March",
+      "type": "Manhua",
+      "stratum": "lesser-known",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 64382072124,
+      "top_title": "Chang Ge Xing"
+    },
+    {
+      "key": "naruto-ja",
+      "query": "ナルト",
+      "type": "Manga",
+      "stratum": "multilingual",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 17360452316,
+      "top_title": "Naruto"
+    },
+    {
+      "key": "naruto-zh",
+      "query": "火影忍者",
+      "type": "Manga",
+      "stratum": "multilingual",
+      "bl": false,
+      "rank": 1,
+      "candidates": 25,
+      "matched_id": 17360452316,
+      "top_title": "Naruto"
+    },
+    {
+      "key": "naruto-ru",
+      "query": "Наруто",
+      "type": "Manga",
+      "stratum": "multilingual",
+      "bl": false,
+      "rank": 1,
+      "candidates": 12,
+      "matched_id": 17360452316,
+      "top_title": "Naruto"
+    }
+  ],
+  "filter_checks": [
+    {
+      "query": {
+        "genres": [
+          "Yaoi"
+        ],
+        "publication_types": [
+          "Manhwa"
+        ],
+        "min_rating": 7.0
+      },
+      "checked": 4,
+      "passed": 4,
+      "accuracy": 1.0
+    },
+    {
+      "query": {
+        "genres": [
+          "Action",
+          "Romance"
+        ],
+        "exclude_genres": [
+          "Comedy"
+        ]
+      },
+      "checked": 25,
+      "passed": 25,
+      "accuracy": 1.0
+    },
+    {
+      "query": {
+        "categories": [
+          "Strong Female Lead",
+          "-Reincarnation"
+        ]
+      },
+      "checked": 3,
+      "passed": 3,
+      "accuracy": 1.0
+    }
+  ]
+}
